@@ -48,8 +48,7 @@ import streamlit as st
 # ... diğer importlar ...
 
 #  Anahtarı Streamlit'in gizli (secrets) depolama alanından oku.
-MY_API_KEY = st.secrets["AIzaSyARlKDjELdKMvk0IjNG_U3NTNRUjmcB68I"]
-
+MY_API_KEY = st.secrets["GEMINI_API_KEY"]
 
 # AI Kurulumu
 try:
